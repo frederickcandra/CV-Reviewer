@@ -1,0 +1,14 @@
+com\rakamin\aievaluator\service\AIService$ProjectEvaluation.class
+com\rakamin\aievaluator\service\AIService$CVEvaluation.class
+com\rakamin\aievaluator\model\Document$DocumentType.class
+com\rakamin\aievaluator\model\EvaluationJob$JobStatus.class
+com\rakamin\aievaluator\service\EvaluationService.class
+com\rakamin\aievaluator\model\Document.class
+com\rakamin\aievaluator\model\EvaluationJob.class
+com\rakamin\aievaluator\service\AIService.class
+com\rakamin\aievaluator\AiEvaluatorApplication.class
+com\rakamin\aievaluator\repository\DocumentRepository.class
+com\rakamin\aievaluator\controller\EvaluationController$EvaluationRequest.class
+com\rakamin\aievaluator\controller\EvaluationController.class
+com\rakamin\aievaluator\repository\EvaluationJobRepository.class
+com\rakamin\aievaluator\service\DocumentService.class
